@@ -1,0 +1,1 @@
+Upload the extracted files to the root of the public sreelekshmi-girish-wedding repository. Enable GitHub Pages from main / (root). Expected URL: https://wedding-management.github.io/sreelekshmi-girish-wedding/
